@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Syed Tusher
 
-<!--
-**syed-tusher/syed-tusher** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring full stack developer from Habiganj, Bangladesh, and a Physics undergraduate.
 
-Here are some ideas to get you started:
+## Skills
+- HTML, CSS, JavaScript
+- WordPress
+- Responsive web design
+- On-page SEO and keyword research
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently working on
+- Improving my JavaScript
+- Building practice projects
+- Working toward full stack development
+
+## Contact
+- Email: syedreza.web@gmail.com
+- LinkedIn: [syed-tusher](https://linkedin.com/in/syed-tusher)
